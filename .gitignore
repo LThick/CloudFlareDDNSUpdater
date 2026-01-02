@@ -1,0 +1,36 @@
+# Cloudflare credentials and configuration
+.cloudflare/
+*.env
+api_token
+cloudflare-ddns.env
+
+# Exclude user-specific config files
+!cloudflare-ddns.env.example
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Test files
+test/
+tmp/
